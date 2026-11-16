@@ -1,4 +1,4 @@
-<genxml>
+﻿<genxml>
   <systemkey>rocketeventsapi</systemkey>
 	<basesystemkey>rocketdirectoryapi</basesystemkey>
 	<systemname>RocketEvents</systemname>
@@ -48,7 +48,7 @@
 			  <securityrolesadministrators>1</securityrolesadministrators>
 			  <securityrolesmanager>0</securityrolesmanager>
 			  <securityroleseditor>0</securityroleseditor>
-			  <securityrolesclienteditor>0</securityrolesclienteditor>
+			  <securityrolescollaborator>0</securityrolescollaborator>
 			  <securityrolesregisteredusers>0</securityrolesregisteredusers>
 			  <securityrolessubscribers>0</securityrolessubscribers>
 			  <securityrolesall>0</securityrolesall>
@@ -76,7 +76,7 @@
 			  <securityrolesadministrators>1</securityrolesadministrators>
 			  <securityrolesmanager>0</securityrolesmanager>
 			  <securityroleseditor>0</securityroleseditor>
-			  <securityrolesclienteditor>0</securityrolesclienteditor>
+			  <securityrolescollaborator>0</securityrolescollaborator>
 			  <securityrolesregisteredusers>0</securityrolesregisteredusers>
 			  <securityrolessubscribers>0</securityrolessubscribers>
 			  <securityrolesall>0</securityrolesall>
@@ -105,7 +105,7 @@
 			  <securityrolesadministrators>1</securityrolesadministrators>
 			  <securityrolesmanager>0</securityrolesmanager>
 			  <securityroleseditor>0</securityroleseditor>
-			  <securityrolesclienteditor>0</securityrolesclienteditor>
+			  <securityrolescollaborator>0</securityrolescollaborator>
 			  <securityrolesregisteredusers>0</securityrolesregisteredusers>
 			  <securityrolessubscribers>0</securityrolessubscribers>
 			  <securityrolesall>0</securityrolesall>
@@ -133,7 +133,7 @@
 			  <securityrolesadministrators>1</securityrolesadministrators>
 			  <securityrolesmanager>0</securityrolesmanager>
 			  <securityroleseditor>0</securityroleseditor>
-			  <securityrolesclienteditor>0</securityrolesclienteditor>
+			  <securityrolescollaborator>0</securityrolescollaborator>
 			  <securityrolesregisteredusers>0</securityrolesregisteredusers>
 			  <securityrolessubscribers>0</securityrolessubscribers>
 			  <securityrolesall>0</securityrolesall>
@@ -166,7 +166,7 @@
         <securityrolesadministrators>1</securityrolesadministrators>
         <securityrolesmanager>1</securityrolesmanager>
         <securityroleseditor>1</securityroleseditor>
-        <securityrolesclienteditor>0</securityrolesclienteditor>
+        <securityrolescollaborator>0</securityrolescollaborator>
         <securityrolesregisteredusers>0</securityrolesregisteredusers>
         <securityrolessubscribers>0</securityrolessubscribers>
         <securityrolesall>0</securityrolesall>
@@ -194,7 +194,7 @@
 			  <securityrolesadministrators>1</securityrolesadministrators>
 			  <securityrolesmanager>1</securityrolesmanager>
 			  <securityroleseditor>1</securityroleseditor>
-			  <securityrolesclienteditor>0</securityrolesclienteditor>
+			  <securityrolescollaborator>0</securityrolescollaborator>
 			  <securityrolesregisteredusers>0</securityrolesregisteredusers>
 			  <securityrolessubscribers>0</securityrolessubscribers>
 			  <securityrolesall>0</securityrolesall>
