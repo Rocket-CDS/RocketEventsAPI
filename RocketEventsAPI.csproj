@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>netstandard2.0</TargetFramework>
@@ -18,8 +18,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Reference Include="RazorEngine">
-      <HintPath>..\..\DNNrocket\RocketEndInstall\_external\RazorEngine.dll</HintPath>
+    <Reference Include="RocketRazorEngine">
+      <HintPath>..\..\DNNrocket\RocketEndInstall\_external\RocketRazorEngine.dll</HintPath>
     </Reference>
   </ItemGroup>
 
