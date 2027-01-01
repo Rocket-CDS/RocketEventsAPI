@@ -166,7 +166,7 @@
         <securityrolesadministrators>1</securityrolesadministrators>
         <securityrolesmanager>1</securityrolesmanager>
         <securityroleseditor>1</securityroleseditor>
-        <securityrolescollaborator>0</securityrolescollaborator>
+        <securityrolescollaborator>1</securityrolescollaborator>
         <securityrolesregisteredusers>0</securityrolesregisteredusers>
         <securityrolessubscribers>0</securityrolessubscribers>
         <securityrolesall>0</securityrolesall>
@@ -194,7 +194,7 @@
 			  <securityrolesadministrators>1</securityrolesadministrators>
 			  <securityrolesmanager>1</securityrolesmanager>
 			  <securityroleseditor>1</securityroleseditor>
-			  <securityrolescollaborator>0</securityrolescollaborator>
+			  <securityrolescollaborator>1</securityrolescollaborator>
 			  <securityrolesregisteredusers>0</securityrolesregisteredusers>
 			  <securityrolessubscribers>0</securityrolessubscribers>
 			  <securityrolesall>0</securityrolesall>
